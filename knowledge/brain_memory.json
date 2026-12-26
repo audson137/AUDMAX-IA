@@ -1277,6 +1277,15 @@
       "type": "dream_memory",
       "strength": 60,
       "connections": []
+    },
+    {
+      "id": "sonho_2026-12-26",
+      "concept": "sonho_2026-12-26",
+      "data": "# Sonho 2026-12-26 QGIS+CapCut Produto 9",
+      "source": "knowledge/sono",
+      "type": "dream_memory",
+      "strength": 60,
+      "connections": []
     }
   ],
   "synapses": [],
